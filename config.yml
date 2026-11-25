@@ -1,0 +1,10 @@
+token: "${TOKEN}"
+panel:
+  embed_title: "Krampuksen Joulukalenteri 2026 🎄"
+  embed_description: "Paina alla olevaa nappia avataksesi joulukalenterisi!\nJokainen luukku aukeaa kello 00:00 Helsingin aikaa."
+  image_url: ""
+  button_label: "Avaa kalenteri"
+owners:
+  - "1274991074615496766"
+channel_id: "PLACEHOLDER_CHANNEL_ID"
+status: "Krampuksen joulukalenteria 🎄"

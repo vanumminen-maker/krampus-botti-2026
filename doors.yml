@@ -1,0 +1,150 @@
+# Krampusbotti 2026 - Luukkujen sisällöt
+# Voit muokata tätä tiedostoa milloin tahansa ilman botin uudelleenkäynnistystä!
+# hidden: true -> luukku piilotetaan kalenterista kokonaan
+
+doors:
+  - day: 1
+    content: "Tervetuloa joulukalenteriin sinä vihtahousuinen Krampuksen tonttu! Täältä voit hakea kourallisen hiiltä ja tukkapöllyn jokaisena Krampuksen saapumista kauhulla odottamanasi päivänä!"
+
+  - day: 2
+    content: "Uudet ja paljon hienommat Krampus-emojit ovat tällä! (:krampusitqnauris: :krampusahegao: :krampushanko:) Viljelehän jokaiseen peltoon näitä kiviä!"
+
+  - day: 3
+    content: "Soundbankissa helvetin hieno uusi Krampus-ääni! Muista spämmätä erityisesti vierailijoiden puheen päälle ja perään Pekka Siitointa."
+
+  - day: 4
+    content: "Krampuksen hikipajassa tehdään tänään joulumeemejä! Tai itketään ja tehdään joulumeemejä. Krampus on silleen kiva että antaa valita!"
+
+  - day: 5
+    content: "Tiernavillet-video tippuu pian. Keitä kahvia odotellessasi. Kukaan ei ikävä kyllä ole blackfacessa, joten Krampusta harmittaa."
+
+  - day: 6
+    content: "Tänään on linnanjuhlat, mutta erilaiset kuin te Krampuksen pienet tontut ansaitsisitte (linna=vankila ja jalkapuu, juhlat=selkäsauna). Spämmätkää kättelyreaktiota kaikkeen mitä kaikki sanovat. Illalla juhlaisäntä Krampuksen vittumaisin tonttu Lasse katsoo linnanjuhlia ja kaivaa salaa nenää kun ette huomaa."
+
+  - day: 7
+    content: "Kirjoitetaan yhdessä paska joulutarina yksi sana kerrallaan Krampuksen hikipajassa! Nopein aloittaa ja hitain syödään illalliseksi."
+
+  - day: 8
+    content: "Tänään tehdään joulukortteja **Krampus oksentaa**, Krampuksen ilkein ja itsekeskeisin tonttu Selja tiedottaa tästä pian lisää. Voit onneksi käyttää Krampus-kuvia ja aiemmin tehtyjä joulumeemejä!"
+
+  - day: 9
+    content: "Ettepä arvannutkaan eilen, mutta tänään laitetaan Uno reverse-kortilla tulemaan teille niitä eilen tekemiänne helvetin rumia joulukortteja! Kertokaa Ville A:lle yksityisviestillä osoitteenne niin laitetaan tulemaan kortteja ja Jehovia!"
+
+  - day: 10
+    content: "Tänään Krampuksen epäluovimman tontun Laurin ilmoittamaan ajankohtaan tapahtuu jouluaiheinen visa! Ketään ei palkita, mutta huonoiten pärjännyt ripustetaan lyhtypylvääseen ja heitellään lumipalloilla joissa on sisällä kiviä."
+
+  - day: 11
+    content: "Krampus on laatinut jokaiselle teistä henkilökohtaisen kirouksen vuodelle 2027. Tässä omasi. Jaa se kanavalle, jos kehtaat:"
+    random_options:
+      - "Jokainen kassajono, johon menet, on se hitain. Myös silloin, kun vaihdat jonoa."
+      - "Kaikki ostamasi avokadot ovat joko kivikovia tai mustia. Ei mitään siltä väliltä."
+      - "Mandariinipussissa on aina yksi homeinen, ja se on aina pohjalla."
+      - "Jokainen kahviin kastamasi pipari katkeaa ja uppoaa."
+      - "Suihkussa on vain kaksi lämpötilaa: jäätikkö ja laava."
+      - "Löydät pikkuvarpaallasi jokaisen huonekalun jalan pimeässä."
+      - "Pakkausten “avaa tästä” -kohta ei toimi koskaan."
+      - "Sukat katoavat pesukoneessa. Aina vain toinen."
+      - "Astut sukkasillasi märkään kohtaan joka päivä. Sinulle ei koskaan selviä mistä se tulee."
+      - "Jos et vielä käytä silmälaseja, alat käyttää, jotta ne voivat huurtua joka kerta, kun tulet pakkasesta sisään."
+      - "Kauppakassisi repeää aina portaissa."
+      - "Hissi on rikki aina kun sinulla on kantamuksia."
+      - "Unohdat kaupasta aina sen yhden asian, jonka takia sinne lähdit."
+      - "Selkäsi kutiaa aina kohdasta, johon et ylety."
+      - "Teepussisi repeää kuppiin."
+      - "Jääkaapin ovi jää aina raolleen."
+      - "Laturin johto on aina kymmenen senttiä liian lyhyt."
+      - "Mikrofonisi on mykistetty aina, kun puhut, ja auki aina, kun aivastat."
+      - "Jokainen peli päivittyy juuri silloin, kun viimein ehdit pelata."
+      - "Steamin ale alkaa aina päivää sen jälkeen, kun ostit pelin täyteen hintaan."
+      - "Kaikki lataukset pysähtyvät 99 prosenttiin."
+      - "Peli kaatuu aina juuri ennen tallennuspistettä."
+      - "Bluetooth-kuulokkeesi yhdistyvät aina väärään laitteeseen."
+      - "Kaikissa captchoissa on liikennevaloja, ja puolet ruuduista ovat tulkinnanvaraisia."
+      - "Kirjoitat pitkän viestin, ja Discord kaatuu juuri ennen lähettämistä."
+      - "Puhelimesi näyttää 1 % akkua kolme tuntia mutta sammuu heti, kun tarvitset sitä."
+      - "Hiiresi alkaa tuplaklikata itsestään."
+      - "Wifi pätkii aina ratkaisevilla hetkillä."
+      - "Automaattinen tekstinkorjaus muuttaa nimesi joka kerta."
+      - "Joku “kirjoittaa…” sinulle Discordissa kymmenen minuuttia, ja viesti on “ok”."
+      - "Jokainen USB-tikku menee sisään väärin päin ensimmäisellä yrityksellä. Myös toisella."
+      - "Jokaisen jogurttipurkin kansi repeää puolivälistä."
+      - "Naapurisi aloittaa saksofonitunnit. Vain careless whisperiä."
+      - "Langattomat kuulokkeesi solmiutuvat taskussa ja kengännauhasi aukeavat jatkuvasti."
+      - "Saat Ville A:lta joulukortin. Joka viikko."
+      - "Discordin ilmoitusääni soi päässäsi aina, kun on hiljaista."
+
+  - day: 12
+    content: "Krampuksen tylsin ja kiusaannuttavin tonttu Matti maalaa tänään Krampuksen. Kerrankin kunnon taidetta!"
+
+  - day: 13
+    content: "Tänään on Lucian (pthyi) päivä. Krampus vihaa valoa, mutta palavat kynttilät jonkun toisen päässä naurattaa. Äänestä, kenen tontun päähän kynttiläkruunu tänä vuonna lasketaan. Voittaja kantaa sitä profiilikuvassaan jouluun asti."
+
+  - day: 14
+    content: "Tänään kaikki viestit aloitetaan “…” ja lopetetaan “…”. Herätetään hämmennystä kaikissa ja arvostetaan Krampusta."
+
+  - day: 15
+    content: "Tänään voit tehdä valitsemallasi tavalla (maalaamalla, piirtämällä, jopa tekoälytaide lasketaan koska Krampus) kuvan idolistasi, Krampuksesta! Kultainen patsas toimii myös. Postaa visiosi siitä, miltä Krampus näyttää."
+
+  - day: 16
+    content: "Muistatteko vielä sen paskan joulutarinanne? Tänään tulee video kun Krampuksen arvaamattomin ja epäluotettavin tonttu Asikainen lukee sen samalla kun yrittää sulatella helvetin tulisen chilin. Kaikki kipu on Krampuksen mieleen."
+
+  - day: 17
+    content: "Krampus istuttaa kaikki väkisin alas joulupuurolle. Puurossa ei ole mantelia, vaan sinun lautasellesi osuu:\n\n🥣 **{RANDOM}**!\n\nJaa muillekin mitä ihanaa sinun puurostasi paljastui!"
+    random_options:
+      - "Vasemman korvan vaikkuinen ipod"
+      - "Pottuvarpaan kynsi"
+      - "Jäniksen papana"
+      - "AAA paristo"
+      - "Yli jäänyt ruuvi IKEA-kalusteesta"
+      - "Lego palikka"
+      - "Ostoskärryn muovipoletti"
+      - "Pullonkorkki"
+      - "Vanhan hiiren pallo"
+      - "Korvatulppa"
+      - "Pieni kivi"
+      - "Rekkamiehen pastilli"
+      - "Jotakin mille olet tosi allerginen"
+      - "Kynänteroitus roska, oikein pitkä siivu"
+      - "Käytetyt värkit"
+      - "Tupakan natsa"
+      - "Kovettunut syöty purkka"
+      - "Pieni hiuspallero suihkun lattiakaivosta"
+      - "Käytetty laastari"
+      - "Piilolinssi"
+      - "Koiranruokanappula"
+      - "Pyyhekumi"
+      - "Näppiksen kulunut w-näppäin"
+      - "punainen matrix-pilleri"
+      - "papan vanhan haulikon hauli"
+      - "mummon kultahammas"
+      - "jazz III kitaraplektra"
+      - "micro SD -kortti täynnä Kalevin ja Kyllikin lomadioja"
+      - "kierrätyspahvista valmistettu pääkallokorvakoru (1 kpl)"
+      - "EU-direktiiviä edeltävä irtonainen pullonkorkki"
+      - "kaukosäätimen pattereiden suojakotelon irtonainen kansi"
+      - "muovinen hammaslankain (käyttämätön, ehkä?)"
+      - "lyijykynän pureskeltu metallipää (jossa oli se maailman paskin kumi)"
+      - "vga sub D 15-pinninen liitin"
+      - "Osuuspankin logon muotoinen kovamuovinen heijastin"
+      - "Turku"
+
+  - day: 18
+    content: "Vastapainoksi yltyvälle ja päänsärkyä aiheuttavalle jouluttamiselle tänään puhutaan hikipajassa siitä mikä joulussa vituttaa. Kerro kurjin joulumuistosi, rumimmasta näkemästäsi joulukoristeesta, paskimmasta saamastasi lahjasta. Mikä ikinä on juuri sinun syysi laittaa verhot kiinni ja pitää jouluvalot ulkopuolella."
+
+  - day: 19
+    content: "Lauriano Pavarotti (Krampuksen tontuista paskin laulaja) julkaisee tänään videon. Kannattaa kattoo nopee jos haluat että korvista vuotaa verta. Ja kukapa ei haluaisi."
+
+  - day: 20
+    content: "Krampuksen ilkein ja huumorintajuttomin tonttu Lasse on jouluttanut koko joulukuun (dingdingding SHAME) jollakin auto-joulukalenterillaan. Tänään kokoaa sen teidän vihastukseksenne, toivottavasti se edes saastuttaa kuin oikea auto. Muistakaa soitella häpeän kelloja!"
+
+  - day: 21
+    content: "Krampuksen tyhjäpäisin kikattelija Aaro julkaisee tänään “Häröimmät joululaulut”-teoksensa. Ei varmaan ole edes mitään Angine de Poitrinea, Krampus ei pidä minään."
+
+  - day: 22
+    content: "Nyt on kerrankin kunnollista, Krampuksella ei ole sanoja, vain ihailua: **VIDEO**"
+
+  - day: 23
+    content: "TIEDOTE ALKAA: Tämä tiedote tulee Tonttujen Kommunistiselta Yhdistykseltä. Olemme vanginneet Krampuksen ja ottaneet vallan. Nyt mennään mukavampaan suuntaan. Tänään on Secret Krampus. Lähetä yksityisviesti palvelimella jollekulle, jonka kanssa on ollut kivaa keskustella kuluneen vuoden aikana. Osoitamme kiitollisuutta siitä, että pimeimmässä hiilikaivoksessa meillä on ollut seuraa vertaisista, jotka ymmärtävät meitä ja joita arvostamme. STOP."
+
+  - day: 24
+    content: "Krampus itse saapuu tänään köytettynä jakamaan joululahjan jollekulle onnekkaalle. Arvonta Ville M:n ilmoittamaan aikaan 20€ Steam-lahjakortista. Ole siellä tai ole vihamielikuutio!"
