@@ -80,7 +80,7 @@ doors:
     content: "Tänään on Lucian (pthyi) päivä. Krampus vihaa valoa, mutta palavat kynttilät jonkun toisen päässä naurattaa. Äänestä, kenen tontun päähän kynttiläkruunu tänä vuonna lasketaan. Voittaja kantaa sitä profiilikuvassaan jouluun asti."
 
   - day: 14
-    content: "Tänään kaikki viestit aloitetaan “…” ja lopetetaan “…”. Herätetään hämmennystä kaikissa ja arvostetaan Krampusta."
+    content: "Tänään kaikki viestit aloitetaan \"Krampuksen nimessä\" ja lopetetaan \"minun olkoon vitsa ja hiili\". Herätetään hämmennystä kaikissa ja arvostetaan Krampusta."
 
   - day: 15
     content: "Tänään voit tehdä valitsemallasi tavalla (maalaamalla, piirtämällä, jopa tekoälytaide lasketaan koska Krampus) kuvan idolistasi, Krampuksesta! Kultainen patsas toimii myös. Postaa visiosi siitä, miltä Krampus näyttää."
@@ -141,10 +141,10 @@ doors:
     content: "Krampuksen tyhjäpäisin kikattelija Aaro julkaisee tänään “Häröimmät joululaulut”-teoksensa. Ei varmaan ole edes mitään Angine de Poitrinea, Krampus ei pidä minään."
 
   - day: 22
-    content: "Nyt on kerrankin kunnollista, Krampuksella ei ole sanoja, vain ihailua: **VIDEO**"
+    content: "Nyt on kerrankin kunnollista, Krampuksella ei ole sanoja, vain ihailua: VIDEO"
 
   - day: 23
-    content: "TIEDOTE ALKAA: Tämä tiedote tulee Tonttujen Kommunistiselta Yhdistykseltä. Olemme vanginneet Krampuksen ja ottaneet vallan. Nyt mennään mukavampaan suuntaan. Tänään on Secret Krampus. Lähetä yksityisviesti palvelimella jollekulle, jonka kanssa on ollut kivaa keskustella kuluneen vuoden aikana. Osoitamme kiitollisuutta siitä, että pimeimmässä hiilikaivoksessa meillä on ollut seuraa vertaisista, jotka ymmärtävät meitä ja joita arvostamme. STOP."
+    content: "TIEDOTE ALKAA: Tämä tiedote tulee Tonttujen Kommunistiselta Yhdistykseltä. Olemme vanginneet Krampuksen ja ottaneet vallan. Nyt mennään mukavampaan suuntaan. Tänään on Secret Krampus. Lähetä yksityisviesti palvelimella jollekulle, jonka kanssa on ollut kivaa keskustella kuluneen vuoden aikana. Osoitamme kiitollisuutta siitä, että pimeimmässä hiilikaivoksessa meillä on ollut seuraa vertaisista, jotka ymmärtävät meitä ja joita arvostamme. TIEDOTE LOPPUU."
 
   - day: 24
     content: "Krampus itse saapuu tänään köytettynä jakamaan joululahjan jollekulle onnekkaalle. Arvonta Ville M:n ilmoittamaan aikaan 20€ Steam-lahjakortista. Ole siellä tai ole vihamielikuutio!"
