@@ -1,10 +1,35 @@
-import { ButtonInteraction, EmbedBuilder } from 'discord.js';
+import { ButtonInteraction, EmbedBuilder, MessageFlags } from 'discord.js';
 import { Config } from '../config';
-import { isDayOpened, markDayOpened, getUserReward, setUserReward } from '../database';
+import {
+  isDayOpened,
+  markDayOpened,
+  getUserReward,
+  setUserReward,
+  getCalendarMessage,
+  setCalendarMessage,
+} from '../database';
 import { getDoor } from '../doors';
 import { isDoorUnlocked, getDoorUnlockTime } from '../time';
+import { createCalendarMessagePayload, needsCalendarSync } from '../commands/kalenteri';
 
-export async function execute(interaction: ButtonInteraction, _config: Config) {
+async function syncSharedCalendarIfNeeded(interaction: ButtonInteraction, config: Config) {
+  const msg = interaction.message;
+  if (msg.flags.has(MessageFlags.Ephemeral)) return;
+
+  const saved = getCalendarMessage();
+  if (!saved || saved.channelId !== interaction.channelId || saved.messageId !== msg.id) {
+    setCalendarMessage(interaction.channelId, msg.id);
+  }
+
+  if (needsCalendarSync(msg)) {
+    const payload = createCalendarMessagePayload(config);
+    await msg.edit(payload).catch((err) => {
+      console.error('⚠️ Yhteisen kalenteriviestin päivitys epäonnistui:', err);
+    });
+  }
+}
+
+export async function execute(interaction: ButtonInteraction, config: Config) {
   const parts = interaction.customId.split('-');
   const day = parseInt(parts[1], 10);
 
@@ -33,6 +58,7 @@ export async function execute(interaction: ButtonInteraction, _config: Config) {
       content: `🔒 Tämä luukku aukeaa joulukuun ${day}. päivä kello 00:00 Helsingin aikaa!\n*(Avautuu ${unlockTime.format('D.M.YYYY HH:mm')} EET)*`,
       ephemeral: true,
     });
+    await syncSharedCalendarIfNeeded(interaction, config);
     return;
   }
 
@@ -58,6 +84,7 @@ export async function execute(interaction: ButtonInteraction, _config: Config) {
       content: `🔓 Olet jo avannut luukun **${day}**!\n\nSe sisälsi:\n${fullContent}`,
       ephemeral: true,
     });
+    await syncSharedCalendarIfNeeded(interaction, config);
     return;
   }
 
@@ -71,6 +98,7 @@ export async function execute(interaction: ButtonInteraction, _config: Config) {
     .setFooter({ text: 'Hyvää joulua, Krampuksen tonttu! 🎅' });
 
   await interaction.reply({ embeds: [embed], ephemeral: true });
+  await syncSharedCalendarIfNeeded(interaction, config);
 }
 
 export default { execute };

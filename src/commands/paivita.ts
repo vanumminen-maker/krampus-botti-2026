@@ -1,9 +1,10 @@
 import {
   SlashCommandBuilder,
   ChatInputCommandInteraction,
+  ComponentType,
 } from 'discord.js';
 import { Config } from '../config';
-import { getCalendarMessage } from '../database';
+import { getCalendarMessage, setCalendarMessage } from '../database';
 import { createCalendarMessagePayload } from './kalenteri';
 
 export const data = new SlashCommandBuilder()
@@ -19,10 +20,31 @@ export async function execute(interaction: ChatInputCommandInteraction, config: 
     return;
   }
 
-  const saved = getCalendarMessage();
+  let saved = getCalendarMessage();
+
+  // Jos viestiä ei ole muistissa (esim. uudelleenkäynnistyksen jälkeen), etsi se tästä kanavasta
+  if (!saved && interaction.channel && 'messages' in interaction.channel) {
+    const recent = await interaction.channel.messages.fetch({ limit: 50 }).catch(() => null);
+    const found = recent?.find(
+      (m) =>
+        m.author.id === interaction.client.user?.id &&
+        m.components.some(
+          (row) =>
+            row.type === ComponentType.ActionRow &&
+            row.components.some(
+              (c) => c.type === ComponentType.Button && c.customId?.startsWith('open-')
+            )
+        )
+    );
+    if (found) {
+      setCalendarMessage(found.channelId, found.id);
+      saved = { channelId: found.channelId, messageId: found.id };
+    }
+  }
+
   if (!saved) {
     await interaction.reply({
-      content: '❌ Yhteistä kalenteriviestiä ei ole vielä luotu. Luo se ensin komennolla `/kalenteri`.',
+      content: '❌ Yhteistä kalenteriviestiä ei löytynyt muistista eikä tältä kanavalta. Luo uusi komennolla `/kalenteri`.',
       ephemeral: true,
     });
     return;

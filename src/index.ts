@@ -4,7 +4,7 @@ import { loadConfig } from './config';
 import { getDb } from './database';
 
 // Commands
-import kalenteriCmd, { createCalendarMessagePayload } from './commands/kalenteri';
+import kalenteriCmd, { createCalendarMessagePayload, needsCalendarSync } from './commands/kalenteri';
 import panelCmd from './commands/panel';
 import resetCmd from './commands/reset';
 import paivitaCmd from './commands/paivita';
@@ -32,14 +32,14 @@ async function updateSharedCalendarOnSchedule() {
   try {
     const channel = await client.channels.fetch(saved.channelId);
     if (channel && 'messages' in channel) {
-      const msg = await (channel as any).messages.fetch(saved.messageId);
-      if (msg) {
+      const msg = await channel.messages.fetch(saved.messageId);
+      if (msg && needsCalendarSync(msg)) {
         const payload = createCalendarMessagePayload(config);
         await msg.edit(payload);
         console.log('🔄 Yhteinen kalenteriviesti päivitetty ajastetusti.');
       }
     }
-  } catch (err) {
+  } catch {
     // Hiljainen ohitus jos viestiä ei löydy
   }
 }
@@ -69,8 +69,8 @@ client.once('ready', async () => {
   // Päivitä kalenteri käynnistyksen yhteydessä
   await updateSharedCalendarOnSchedule();
 
-  // Tarkista ja päivitä kalenteri 15 minuutin välein (varmistaa että 00:00 luukut päivittyvät)
-  setInterval(updateSharedCalendarOnSchedule, 15 * 60 * 1000);
+  // Tarkista minuutin välein, tarvitseeko kalenteriviestiä päivittää (esim. klo 00:00)
+  setInterval(updateSharedCalendarOnSchedule, 60 * 1000);
 
   console.log('🎄 Krampusbotti 2026 valmis!');
 });

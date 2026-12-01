@@ -6,6 +6,8 @@ import {
   ButtonBuilder,
   ButtonStyle,
   PermissionsBitField,
+  Message,
+  ComponentType,
 } from 'discord.js';
 import { Config } from '../config';
 import { setCalendarMessage, getCalendarMessage } from '../database';
@@ -25,7 +27,7 @@ export function createCalendarMessagePayload(config: Config) {
     .setDescription(
       (config.panel.embed_description ? `${config.panel.embed_description}\n\n` : '') +
       '🎅 **Ohjeet:** Klikkaa päivän luukkua alta! Sisältö avautuu vain sinulle.\n' +
-      '🕒 Luukut aukeavat joka yö kello **00:00** Helsingin aikaa.'
+      '🔓 = Luukku on avattavissa • 🔒 = Odottaa keskiyötä (klo **00:00** Helsingin aikaa)'
     )
     .setFooter({ text: 'Krampus seuraa sinua... 🎅' });
 
@@ -53,9 +55,9 @@ export function buildSharedCalendarRows(doors: ReturnType<typeof getVisibleDoors
 
     const btn = new ButtonBuilder()
       .setCustomId(`open-${door.day}`)
-      .setStyle(unlocked ? ButtonStyle.Danger : ButtonStyle.Secondary)
+      .setStyle(unlocked ? ButtonStyle.Success : ButtonStyle.Secondary)
       .setLabel(`${door.day}`)
-      .setEmoji(unlocked ? '🎄' : '🔒');
+      .setEmoji(unlocked ? '🔓' : '🔒');
 
     currentRow.addComponents(btn);
     buttonsInRow++;
@@ -66,6 +68,36 @@ export function buildSharedCalendarRows(doors: ReturnType<typeof getVisibleDoors
   }
 
   return rows;
+}
+
+/**
+ * Tarkistaa vastaavatko viestin nappien lukkoikonit ja tyylit tämänhetkistä aikataulua ja luukkulistaa.
+ */
+export function needsCalendarSync(message: Message): boolean {
+  const doors = getVisibleDoors();
+  const buttons = message.components.flatMap((row) =>
+    row.type === ComponentType.ActionRow
+      ? row.components.filter((c) => c.type === ComponentType.Button)
+      : []
+  );
+
+  if (buttons.length !== doors.length) return true;
+
+  for (let i = 0; i < doors.length; i++) {
+    const door = doors[i];
+    const btn = buttons[i];
+    if (!btn || btn.customId !== `open-${door.day}`) return true;
+
+    const unlocked = isDoorUnlocked(door.day);
+    const expectedEmoji = unlocked ? '🔓' : '🔒';
+    const expectedStyle = unlocked ? ButtonStyle.Success : ButtonStyle.Secondary;
+
+    if (btn.emoji?.name !== expectedEmoji || btn.style !== expectedStyle) {
+      return true;
+    }
+  }
+
+  return false;
 }
 
 export async function execute(interaction: ChatInputCommandInteraction, config: Config) {
